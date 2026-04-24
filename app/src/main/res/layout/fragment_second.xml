@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SecondFragment"
+    android:background="@color/lightblue">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/choose"
+        android:textColor="@color/white"
+        android:textSize="24dp"
+        android:textStyle="bold"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="22dp"
+        />
+        <ImageView
+            android:layout_width="300dp"
+            android:layout_height="180dp"
+            android:src="@drawable/perim_treug2"
+            android:visibility="invisible"
+            />
+        <ImageView
+            android:layout_marginTop="40dp"
+            android:layout_width="match_parent"
+            android:layout_height="280dp"
+            android:src="@drawable/circle"/>
+
+        <Spinner
+            android:layout_marginTop="370dp"
+            android:layout_width="300dp"
+            android:id="@+id/spinner"
+            android:layout_height="45dp"
+            android:background="@drawable/edittextback"
+            android:layout_centerHorizontal="true"/>
+
+        <View
+            android:layout_width="280dp"
+            android:layout_height="2dp"
+            android:layout_alignBottom="@+id/spinner"
+            android:layout_centerHorizontal="true"
+            android:layout_marginBottom="10dp"
+            android:background="@color/black"/>
+        <EditText
+            android:paddingLeft="10dp"
+            android:hint="@string/data"
+            android:id="@+id/dataforount"
+            android:layout_width="300dp"
+            android:layout_height="50dp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="450dp"
+            android:background="@drawable/edittextback" />
+
+        <View
+            android:layout_width="280dp"
+            android:layout_height="2dp"
+            android:layout_alignBottom="@+id/dataforount"
+            android:layout_marginBottom="10dp"
+            android:layout_centerHorizontal="true"
+            android:background="@color/black" />
+        <Button
+            android:id="@+id/countbutton"
+            android:layout_width="330dp"
+            android:layout_height="50dp"
+            android:background="@drawable/buttonback"
+            android:text="@string/count"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="590dp"/>
+    </RelativeLayout>
+
+</FrameLayout>

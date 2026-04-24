@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Демин Вариант 1</string>
+    <string name="calc_geom">Геометрический калькулятор</string>
+    <string name="login">Введите логин</string>
+    <string name="password">Введите пароль</string>
+    <string name="registr">Регистрация</string>
+    <string name="choose">Выбор фигуры</string>
+    <string name="data">Введите данные для расчета</string>
+    <string name="count">Выполнить расчет</string>
+    <string name="res">Результат вычисления</string>
+</resources>
