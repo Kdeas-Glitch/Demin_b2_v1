@@ -1,5 +1,6 @@
 package com.example.deminke_02_01
 
+import android.content.Context
 import android.os.Bundle
 import androidx.fragment.app.Fragment
 import android.view.LayoutInflater
@@ -25,7 +26,10 @@ lateinit var  type : TextView
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        val sp =context?.getSharedPreferences("key", Context.MODE_PRIVATE)
         text = view.findViewById(R.id.result)
         type = view.findViewById(R.id.name)
+        text.text=sp?.getString("data","").toString()
+        type.text=sp?.getString("type","").toString()
     }
 }

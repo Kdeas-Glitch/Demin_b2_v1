@@ -47,16 +47,33 @@ class SecondFragment : Fragment() {
         spin.adapter=ArrayAdapter(requireContext(),android.R.layout.simple_spinner_dropdown_item,items)
 
         button.setOnClickListener {
-
+            onClick()
         }
     }
 
     fun onClick(){
+        var sum = 0.0
         if(data.text==null){
             Snackbar.make(requireView(),"Введите данные",Snackbar.LENGTH_LONG);
             return;
         }
-
+        else{
+            if(data.text.toString().toDouble()>0){
+                if(spin.selectedItem.toString()=="круг"){
+                    sum=data.text.toString().toDouble()/6.14;
+                }
+                else{
+                    sum=data.text.toString().toDouble()*3;
+                }
+            }
+            else{
+                Snackbar.make(requireView(),"Должна быть правильные значения",Snackbar.LENGTH_LONG);
+                return;
+            }
+        }
+        val sp =context?.getSharedPreferences("key", Context.MODE_PRIVATE)
+        sp?.edit()?.putString("data",data.text.toString())?.apply()
+        sp?.edit()?.putString("type",spin.selectedItem.toString())?.apply()
         val third = FierdFragment();
         parentFragmentManager.beginTransaction()
             .replace(R.id.frame_container,third)
